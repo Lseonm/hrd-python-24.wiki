@@ -61,6 +61,10 @@
 
 
 ### 2. 파이썬 프로그래밍 기초
+예제 : [Hello World](https://github.com/Lseonm/24_HRD_Python/blob/main/day01/HelloWorld.py)
+[Ex01](https://github.com/Lseonm/24_HRD_Python/blob/main/day01/Ex01.py)
+[Ex02](https://github.com/Lseonm/24_HRD_Python/blob/main/day01/Ex02.py)
+[Ex03](https://github.com/Lseonm/24_HRD_Python/blob/main/day01/Ex03.py)
 * 파일 .venuv (Virtual)
 > .은 리눅스에서 숨김이란 뜻임
 
@@ -187,12 +191,35 @@ print(hp1,hp2,hp3,sep='-')
 > 문자열 연결 연산자 +를 사용
 
 > 문자열 포맷 함수 %를 사용 (%d, %s 등)
+ex) a = 77
+b = '자전거'
+c = 3.3737737
+d = 90
+print('%d, %s, %.2f, %d%%, %6s, %5d' % (a, b, c, d ,b ,a))
+
+77, 자전거, 3.37, 90%,    자전거,    77
 ```
 
 * 연산자 종류
 > ? (elvis 연산자)
 
 > := (walrus 연산자)
+
+
+
+### 3. 조건문
+예제 : [Ex04](https://github.com/Lseonm/24_HRD_Python/blob/main/day01/Ex04.py)
+[if 예제](https://github.com/Lseonm/24_HRD_Python/blob/main/day01/If_Ex.py)
+
+* 파이썬엔 중괄호가 없음 (콜론 과 들여쓰기 사용)
+```
+사용법 if( ) : ==> 괄호는 써도되지만 안쓰는걸 권장함
+
+ex) if x > 0 :
+        print("양수")
+    else : 
+        print("음수")
+```
 
 
 
@@ -205,3 +232,7 @@ print(hp1,hp2,hp3,sep='-')
 
 ***
 ### TIP
+* 프로그래밍 할 때 주석 처리를 잘해야 함 (날짜, 내용 등)
+```
+버전 관리 (Version Management)
+```

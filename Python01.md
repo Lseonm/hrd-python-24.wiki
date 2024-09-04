@@ -178,13 +178,23 @@ print(int(number1) + int(number2))
 ```
 > print() 함수 사용
 
-> argument에 sep을 이용
+> argument에 sep을 이용 (separate)
+ex) hp1 = '010'
+hp2 = '1234'
+hp3 = '5678'
+print(hp1,hp2,hp3,sep='-')
 
 > 문자열 연결 연산자 +를 사용
 
 > 문자열 포맷 함수 %를 사용 (%d, %s 등)
-
 ```
+
+* 연산자 종류
+> ? (elvis 연산자)
+
+> := (walrus 연산자)
+
+
 
 
 

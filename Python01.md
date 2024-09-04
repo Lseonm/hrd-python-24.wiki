@@ -126,11 +126,65 @@ word[0] ==> 'a'
 
 슬라이스 연산자 (:) => for 구문이 들어가 있음 ex) [0:3] => for(int i = 0; i < 3; i++)
 word[ :3] (= [0:3) ==> 'app'
+
+처음부터 끝까지
+word[] ==> 'apple' 
+```
+
+* 문자열 연산자 오버로드
+> '*'
+```
+ex) word = "Apple"
+
+print(word * 5)  ==> AppleAppleAppleAppleApple
+```
+
+* 프로모션
+```
+ex) a = 10
+b = 20.2
+print(float(a)+b)
+자동으로 프로모션되지만 이렇게 하는게 더 좋은 코딩 습관
+```
+
+* 문자열 길이 구하기
+> len() 함수 (내장함수)
+```
+ex) message = "안녕하세요!"
+str_len = len(message)
+print(str_len)
+
+6
 ```
 
 
+* 입력 함수
+> input() 함수
+```
+ex) name = input("너의 이름은? ")
+print(f"이름 :{name}")
+```
+
+> 입력 함수는 아스키값으로 모두 문자열로 처리됨 -> int로 바꿔야 함
+```
+ex) number1 = input("첫 번째 값 입력 : ")
+number2 = input("두 번째 값 입력 : ")
+
+print(int(number1) + int(number2))
+```
 
 
+* print() 함수 사용법 4가지
+```
+> print() 함수 사용
+
+> argument에 sep을 이용
+
+> 문자열 연결 연산자 +를 사용
+
+> 문자열 포맷 함수 %를 사용 (%d, %s 등)
+
+```
 
 
 

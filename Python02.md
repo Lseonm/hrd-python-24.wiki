@@ -1,6 +1,11 @@
 ## Day2
 
 ###  1. 조건문 복습
+예제 : 
+[if 복습](https://github.com/Lseonm/24_HRD_Python/blob/main/Day02/If_Review.py)
+
+[간단한 계산기](https://github.com/Lseonm/24_HRD_Python/blob/main/Day02/Caculator_Ex.py)
+
 * 조건문
 > if문 (switch X)
 
@@ -30,6 +35,8 @@
 
 
 ### 3. 반복문 for
+예제 : 
+[for문](https://github.com/Lseonm/24_HRD_Python/blob/main/Day02/forEx.py)
 * 형태 => for ~ in :
 ```
 ex) for x in range(5):
@@ -89,6 +96,8 @@ for i in range(20, 0, -2):
 
 
 ### 4. 반복문 while
+예제 : [while문](https://github.com/Lseonm/24_HRD_Python/blob/main/Day02/While_Ex.py)
+
 * 형태
 ```
 변수 값 초기화
@@ -105,6 +114,8 @@ while 조건문:
 
 
 ### 5. 리스트 (List)
+예제 : [List 예제](https://github.com/Lseonm/24_HRD_Python/blob/main/Day02/List_Ex.py)
+
 * 파이썬에는 배열이 없음 (넘파이(numpy)로 사용 가능)
 
 * 리스트 형태 대괄호로 구현 [ , , ,]

@@ -63,8 +63,8 @@
 ### 2. 파이썬 프로그래밍 기초
 예제 : [Hello World](https://github.com/Lseonm/24_HRD_Python/blob/main/Day01/HelloWorld.py)
 [Ex01](https://github.com/Lseonm/24_HRD_Python/blob/main/Day01/Ex01.py)
-[Ex02](https://github.com/Lseonm/24_HRD_Python/blob/main/day01/Ex02.py)
-[Ex03](https://github.com/Lseonm/24_HRD_Python/blob/main/day01/Ex03.py)
+[Ex02](https://github.com/Lseonm/24_HRD_Python/blob/main/Day01/Ex02.py)
+[Ex03](https://github.com/Lseonm/24_HRD_Python/blob/main/Day01/Ex03.py)
 * 파일 .venuv (Virtual)
 > .은 리눅스에서 숨김이란 뜻임
 
@@ -208,8 +208,8 @@ print('%d, %s, %.2f, %d%%, %6s, %5d' % (a, b, c, d ,b ,a))
 
 
 ### 3. 조건문
-예제 : [Ex04](https://github.com/Lseonm/24_HRD_Python/blob/main/day01/Ex04.py)
-[if 예제](https://github.com/Lseonm/24_HRD_Python/blob/main/day01/If_Ex.py)
+예제 : [Ex04](https://github.com/Lseonm/24_HRD_Python/blob/main/Day01/Ex04.py)
+[if 예제](https://github.com/Lseonm/24_HRD_Python/blob/main/Day01/If_Ex.py)
 
 * 파이썬엔 중괄호가 없음 (콜론 과 들여쓰기 사용)
 ```

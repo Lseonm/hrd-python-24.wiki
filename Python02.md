@@ -124,6 +124,19 @@ while 조건문:
 ```
 * 형식이 없음 (아무 데이터 타입 가능)
 
+* 리스트 읽어오기
+```
+ex) color = ['red', 'green', "blue", "black", "white"]
+
+print(color[1])
+green
+
+print(color[4])
+white
+
+print(color[1:4])
+['green', 'blue', 'black']
+```
 
 
 

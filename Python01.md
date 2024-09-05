@@ -61,8 +61,8 @@
 
 
 ### 2. 파이썬 프로그래밍 기초
-예제 : [Hello World](https://github.com/Lseonm/24_HRD_Python/blob/main/day01/HelloWorld.py)
-[Ex01](https://github.com/Lseonm/24_HRD_Python/blob/main/day01/Ex01.py)
+예제 : [Hello World](https://github.com/Lseonm/24_HRD_Python/blob/main/Day01/HelloWorld.py)
+[Ex01](https://github.com/Lseonm/24_HRD_Python/blob/main/Day01/Ex01.py)
 [Ex02](https://github.com/Lseonm/24_HRD_Python/blob/main/day01/Ex02.py)
 [Ex03](https://github.com/Lseonm/24_HRD_Python/blob/main/day01/Ex03.py)
 * 파일 .venuv (Virtual)

@@ -7,10 +7,10 @@
 [간단한 계산기](https://github.com/Lseonm/24_HRD_Python/blob/main/Day02/Caculator_Ex.py)
 
 * 조건문
-> if문 (switch X)
+> if문 (switch 없음)
 
 * 반복문
-> for, while (do~while X)
+> for, while (do~while 없음)
 
 * with문
 

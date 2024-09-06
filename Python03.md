@@ -1,6 +1,12 @@
 ## Day3
 
 ###  1. 리스트 복습
+리스트 예제 : [Ex2](https://github.com/Lseonm/24_HRD_Python/blob/main/Day03/List_Ex2.py)
+[Ex3](https://github.com/Lseonm/24_HRD_Python/blob/main/Day03/List_Ex3.py)
+[Ex4](https://github.com/Lseonm/24_HRD_Python/blob/main/Day03/List_Ex4.py)
+[Ex5](https://github.com/Lseonm/24_HRD_Python/blob/main/Day03/List_Ex5.py)
+
+
 * 빈 리스트 생성 방법 2가지
 ```
 > score = []
@@ -34,9 +40,16 @@ numbers.remove(3)
 * 3이 여러 개 있어도 앞에서 발견된 3만 삭제됨 *
 ```
 
+* 다차원 리스트 (C의 다차원 배열과 비슷)
+
+다차원 리스트 예제 : [Ex1](https://github.com/Lseonm/24_HRD_Python/blob/main/Day03/Multi_List_Ex.py)
+[Ex2](https://github.com/Lseonm/24_HRD_Python/blob/main/Day03/Multi_List_Ex2.py)
+
 
 
 ### 2. 튜플 (tuple)
+예제 : [tuple 예제](https://github.com/Lseonm/24_HRD_Python/blob/main/Day03/Tuple_Ex.py)
+
 * 소괄호 () 사용
 
 * 리스트와 달리 요소들의 수정과 추가가 불가 (원본 수정 X -> 안전)
@@ -58,6 +71,8 @@ ex) element1 = (1,)
 
 
 ### 3. 딕셔너리 (dict)
+예제 : [dict 예제](https://github.com/Lseonm/24_HRD_Python/blob/main/Day03/dict_Ex.py)
+
 * 키:값 구조
 ```
 * 키는 절대 중복이 되면 안됨 *

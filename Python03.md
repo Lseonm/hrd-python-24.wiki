@@ -27,3 +27,6 @@ score.append()
 ```
 ex) numbers, members 등
 ```
+
+* 원본을 수정하는 프로그램은 안좋은 프로그램임
+> 원본 수정 -> side effect

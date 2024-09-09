@@ -34,8 +34,6 @@ ex) 3을 넣으면 3이 나와야 함.
 
 소비형 함수는 반환타입이 없어서 변수에 대입이 안됨
 
-ex) print() 함수
-
 
 
 
@@ -83,6 +81,11 @@ ex) def show_func():
     print("계좌 출금 불가능")
 
 호출 : show_func()
+
+
+
+
+> 함수의 종류 : ex) print(), input(), range(), list(), append(), remove() 등
 ```
 
 

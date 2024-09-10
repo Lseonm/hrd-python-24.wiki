@@ -1,8 +1,57 @@
 ## Day5
 
-### 1. 
+### 1. global 키워드
+* 지역 변수에서 사용한 변수의 원본 값을 수정하려면 global 키워드로 변수를 선언해야함
+```
+ex) value_1: int = 10
+value_2: int = 20
+
+def swapping() -> None:
+    global value_1
+    global value_2
+    print(f"바뀌기 전 : {value_1, value_2}")
+
+    temp = value_1
+    value_1 = value_2
+    value_2 = temp
+    print(f"바뀐 후 : {value_1, value_2}")
+
+swapping()
+
+print(f"수정된 원본 값 : {value_1, value_2}")
+```
 
 
+
+### 2. 파일 쓰기
+* open() 함수 사용
+> open(file = '파일 이름',(encoding="UTP-8"), mode ='파일모드') 
+```
+파일 모드 종류
+> r : 읽기 모드 (파일 읽을 때)
+
+> w : 쓰기 모드 (파일 내용 작성)
+(파일이 존재하지 않으면 새로운 파일을 열고, 파일이 존재하면 기존 내용을 덮어씀)
+
+> a : 추가 모드 (기존 파일에 새로운 내용 추가)
+```
+
+```
+ex) file = open(file="sample.txt", encoding="UTF-8", mode='w'))
+
+file.write('안녕하세요. 반갑습니다~~~')  --> 위치 포인터가 한 글자마다 위치를 가르킴
+
+file.close() --> 메모리 누수 방지
+
+print('sample.txt 파일 쓰기 완료!')
+```
+
+* 인코딩 방식(UTF-8)으로 써야 함
+```
+open() 함수 매개변수에 encoding="UTF-8"
+```
+
+> 아스키(영문) -> 한글 표현 어려움 -> 유니코드 이용(2byte) -> 이모지(이모티콘) 등 사용 어려워 유니코드가 4byte까지 나옴 -> 글자 커짐 = 데이터 커짐 -> UTF-8 사용
 
 
 

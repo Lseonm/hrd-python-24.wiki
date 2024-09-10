@@ -25,7 +25,7 @@ print(f"수정된 원본 값 : {value_1, value_2}")
 
 ### 2. 파일 쓰기
 * open() 함수 사용
-> open(file = '파일 이름',(encoding="UTP-8"), mode ='파일모드') 
+> open(file = '파일 이름', mode ='w', encoding="UTP-8") 
 ```
 파일 모드 종류
 > r (read) : 읽기 모드 (파일 읽을 때)
@@ -64,8 +64,11 @@ open() 함수 매개변수에 encoding="UTF-8"
 ```
 
 
+
+
+
 ### 3. 파일 읽기
-* open("파일 이름", 'r')
+* open(file = '파일 이름', mode ='r', encoding="UTP-8") 
 
 * 반복문과 readlines()를 활용
 ```
@@ -82,6 +85,8 @@ for line in lines:
 
 file.close()
 ```
+
+
 
 
 

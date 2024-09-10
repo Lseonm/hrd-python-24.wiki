@@ -28,12 +28,12 @@ print(f"수정된 원본 값 : {value_1, value_2}")
 > open(file = '파일 이름',(encoding="UTP-8"), mode ='파일모드') 
 ```
 파일 모드 종류
-> r : 읽기 모드 (파일 읽을 때)
+> r (read) : 읽기 모드 (파일 읽을 때)
 
-> w : 쓰기 모드 (파일 내용 작성)
+> w (write) : 쓰기 모드 (파일 내용 작성)
 (파일이 존재하지 않으면 새로운 파일을 열고, 파일이 존재하면 기존 내용을 덮어씀)
 
-> a : 추가 모드 (기존 파일에 새로운 내용 추가)
+> a (append) : 추가 모드 (기존 파일에 새로운 내용 추가)
 ```
 
 ```
@@ -60,9 +60,28 @@ open() 함수 매개변수에 encoding="UTF-8"
 
 * 인코딩 방식 설정
 ```
-설정 -> 파일 인코딩에서 모두 UTP-8로 설정
+설정 -> 파일 인코딩에서 모두 UTP-8로 설정 -> 디폴트값 UTF-8로 변경됨
 ```
 
+
+### 3. 파일 읽기
+* open("파일 이름", 'r')
+
+* 반복문과 readlines()를 활용
+```
+readlines()만 할 경우 개행문자까지 보임
+
+-> for문을 돌려서 사용
+
+ex) file = open("scoresEx.txt", 'r', encoding="UTF-8")
+lines = file.readlines()
+print(lines) --> 개행문까지 보임(개행은 안됨)
+
+for line in lines:
+    print(line, end="")
+
+file.close()
+```
 
 
 

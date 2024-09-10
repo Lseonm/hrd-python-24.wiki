@@ -94,10 +94,23 @@ file.close()
 
 
 
+
+
+
+
+
 ***
 ### TIP
 * 지역 변수를 뜻하는 키워드 auto
 > 다른 언어에서는 지역 변수를 뜻하는 auto 키워드가 있지만 보통 생략함
 ```
 ex) auto int valut = 20;
+```
+
+* csv, tsv 파일
+```
+csv : comma seperate value (,로 구분된 문자열)
+```
+```
+tsv : tab seperate value
 ```

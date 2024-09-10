@@ -70,6 +70,15 @@ open() 함수 매개변수에 encoding="UTF-8"
 ### 3. 파일 읽기
 * open(file = '파일 이름', mode ='r', encoding="UTP-8") 
 
+* read, readline, readlines
+```
+> read : 파일 전체의 내용을 하나의 문자열로 읽어옴
+
+> readline : 한 줄만 읽어옴
+
+> readlines : 파일 전체를 한 라인씩 읽어 리스트를 만들어줌 (개행문(\n)도 같이 출력됨)
+```
+
 * 반복문과 readlines()를 활용
 ```
 readlines()만 할 경우 개행문자까지 보임

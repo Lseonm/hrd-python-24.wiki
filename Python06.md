@@ -11,10 +11,10 @@ ex) class Animal(object):         # (object는 안써도됨)
         print("Meow")
 
         
-cat = Animal()  # 클래스를 객체화 시킴 (Animal()은 자동으로 생성되는 기본 생성자) ->
+cat = Animal()            # 클래스를 객체화 시킴 (Animal()은 자동으로 생성되는 기본 생성자) ->
                               free store (heap 메모리 공간) 으로 올라감
 
-cat.sound()     # 메소드는 free store 공간을 거쳐 호출됨.
+cat.sound()               # 메소드는 free store 공간을 거쳐 호출됨.
 ```
 
 

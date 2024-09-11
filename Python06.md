@@ -6,7 +6,8 @@
 ex) class Animal(object):         # (object는 안써도됨)
     name = "고양이"               # property == instance 변수
 
-    def sound(self): # (self)를 0번째 매개변수라고 함 -> this (자기 자신의 소속(클래스)을 나타내는 포인터)
+
+    def sound(self):          # (self)를 0번째 매개변수라고 함 -> this (자기 자신의 소속(클래스)을 나타내는 포인터)
         print("Meow")
 
         

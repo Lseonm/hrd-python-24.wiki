@@ -39,6 +39,24 @@ cat.sound()               # 메소드는 free store 공간을 거쳐 호출됨.
 
 
 
+### 2. 생성자
+* 객체를 생성할 때 호출되는 함수
+
+* 생성자 키워드 __init__(self)
+```
+ex)    def __init__(self, name, student_id, department):
+        self.name = name
+        self.student_id = student_id
+        self.department = department
+```
+```
+__new__ 키워드로 생성자를 만들 수 있지만 안 씀 (전부 초기화됨)
+```
+
+
+
+
+
 
 
 

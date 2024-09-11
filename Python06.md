@@ -54,8 +54,19 @@ __new__ 키워드로 생성자를 만들 수 있지만 안 씀 (전부 초기화
 ```
 
 
+### 3. 모듈
+* 모듈을 불러오려면 import 파일명으로 하면됨
+```
+ex) import Module_Ex
+```
 
+* 특정 부분만 사용하기
+> from 패키지명.파일명 import 메소드명
+```
+ex) from Day06.Module_Ex import hello 
 
+-> Day06 패키지의 Moudule_Ex 파일 중 hello 메소드만 가져옴
+```
 
 
 

@@ -1,6 +1,11 @@
 ## Day6
 
 ### 1. 클래스
+예제 : [Ex1](https://github.com/Lseonm/hrd-python-24/blob/main/Day06/Class_Ex.py)
+[Ex2](https://github.com/Lseonm/hrd-python-24/blob/main/Day06/Class_Ex2.py)
+[Ex3](https://github.com/Lseonm/hrd-python-24/blob/main/Day06/Class_Ex3.py)
+[Ex4](https://github.com/Lseonm/hrd-python-24/blob/main/Day06/Class_Ex4.py)
+
 * 변수와 함수를 모아 놓은 것
 ```
 ex) class Animal(object):         # (object는 안써도됨)
@@ -40,6 +45,9 @@ cat.sound()               # 메소드는 free store 공간을 거쳐 호출됨.
 
 
 ### 2. 생성자
+예제 : [Ex1](https://github.com/Lseonm/hrd-python-24/blob/main/Day06/Contructor_Ex.py)
+[Ex2](https://github.com/Lseonm/hrd-python-24/blob/main/Day06/Contructor_Ex2.py)
+
 * 객체를 생성할 때 호출되는 함수
 
 * 생성자 키워드 __init__(self)
@@ -55,6 +63,11 @@ __new__ 키워드로 생성자를 만들 수 있지만 안 씀 (전부 초기화
 
 
 ### 3. 모듈
+예제 : [Ex1](https://github.com/Lseonm/hrd-python-24/blob/main/Day06/Module_Ex.py)
+[get module](https://github.com/Lseonm/hrd-python-24/blob/main/Day06/getModule.Ex.py)
+
+[import](https://github.com/Lseonm/hrd-python-24/blob/main/Day06/Import_Ex.py)
+
 * 모듈을 불러오려면 import 파일명으로 하면됨
 ```
 ex) import Module_Ex

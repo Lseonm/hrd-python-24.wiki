@@ -93,6 +93,9 @@ ex) from Day06.Module_Ex import hello
 ***
 ### TIP
 * 파이썬에는 main함수가 따로 존재하지 않음
+
+예제 : [main Ex](https://github.com/Lseonm/hrd-python-24/blob/main/Day06/Main_Ex.py)
+
 > 따로 알릴 수 있음
 ```
 # main 함수를 알리는 기법

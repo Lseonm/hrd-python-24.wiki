@@ -97,8 +97,7 @@ file.close()
 
 
 
-### 4. 클래스
-* 인스턴스 변수
+### 4. 인스턴스 변수
 ```
 > public, private, default 같은 접근 제한자가 붙을 수 있음
 

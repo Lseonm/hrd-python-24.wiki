@@ -4,6 +4,10 @@
 ```
 숫자, 수치 등 학습할 수 있는 데이터가 있는 페이지
 ```
+```
+자동차 판매실적 (24년 월 별 판매 실적 분석 후 24년 하반기 판매 예측)
+https://auto.danawa.com/auto/?Work=record&Tab=Model&Month=2024-06-00&MonthTo=
+```
 
 ### 발표
 ```

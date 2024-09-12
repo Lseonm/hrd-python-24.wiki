@@ -6,7 +6,7 @@
 ```
 ```
 자동차 판매실적 (24년 월 별 판매 실적 분석 후 24년 하반기 판매 예측)
-https://auto.danawa.com/auto/?Work=record&Tab=Model&Month=2024-06-00&MonthTo=
+[다나와 자동차](https://auto.danawa.com/auto/?Work=record&Tab=Model&Brand=303,307,304,312,321&Month=2024-01-00&MonthTo=)
 ```
 
 ### 발표

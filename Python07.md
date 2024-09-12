@@ -19,7 +19,7 @@ ex) while True:
 ```
 
 
-### 2. 날짜 함수
+### 2. 날짜 모듈
 * datetime의 now() 메소드
 ```
 ex) today = datetime.now()
@@ -31,12 +31,20 @@ print('%s분' % today.minute)
 print('%s초' % today.second)
 ```
 
-* 날짜 출력 형식
+* 날짜 출력 형식 변경
 > strftime() 사용
 ```
-ex) today_str = today.strftime('%Y/%m/%d %H:%M:%S')
+format_date = now_date.strftime("%m/%d/%Y %H-%M-%S")
+--> 날짜를 월/일/년도 형식으로 변경
+--> 시간을 시-분-초 형식으로 변경
+
 print(today_str) 
+--> 출력
 ```
+
+
+
+
 
 
 

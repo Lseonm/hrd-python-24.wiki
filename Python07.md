@@ -55,6 +55,11 @@ Disallow : /membership
 Disallow : /myHollys 
 ```
 
+* 크롤링 과정
+```
+원하는 페이지 -> 데이터 크롤링 -> 엑셀화 (Visualization화(꾸미기))
+```
+
 * BeautifulSoup 패키지
 ```
 웹 페이지의 HTML 소스코드를 쉽게 알아보기 위해 사용
@@ -65,10 +70,12 @@ Disallow : /myHollys
 csv 파일로 변환시켜줌
 ```
 
-* 크롤링 과정
+* matplotlib 패키지
 ```
-원하는 페이지 -> 데이터 크롤링 -> 엑셀화 (Visualization화(꾸미기))
+엑셀을 잘 활용하지 못 할 경우 꾸미는데 유용함
 ```
+
+
 
 
 

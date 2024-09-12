@@ -53,7 +53,6 @@ User-agent : *
 > 크롤링 불가
 Disallow : /membership 
 Disallow : /myHollys 
-
 ```
 
 

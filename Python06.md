@@ -68,9 +68,12 @@ __new__ 키워드로 생성자를 만들 수 있지만 안 씀 (전부 초기화
 
 [import](https://github.com/Lseonm/hrd-python-24/blob/main/Day06/Import_Ex.py)
 
+* 모듈은 XX.py로 된 파이썬 파일임
+
 * 모듈을 불러오려면 import 파일명으로 하면됨
 ```
 ex) import Module_Ex
+import random
 ```
 
 * 특정 부분만 사용하기

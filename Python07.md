@@ -43,7 +43,18 @@ print(today_str)
 ```
 
 
+### 3. 웹 크롤링
+* 크롤링 가능한 사이트 확인 방법
+```
+https://www.hollys.co.kr/robots.txt 접속
+> 크롤링 가능
+User-agent : * 
 
+> 크롤링 불가
+Disallow : /membership 
+Disallow : /myHollys 
+
+```
 
 
 

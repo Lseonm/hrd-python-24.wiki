@@ -1,6 +1,9 @@
 ## Day7
 
 ### 1. random 모듈
+예제 : [Ex1](https://github.com/Lseonm/hrd-python-24/blob/main/Day07/Random_Ex.py)
+[수치 확인](https://github.com/Lseonm/hrd-python-24/blob/main/Day07/Random_Ex2.py)
+
 * import random
 > 난수 기능 제공
 
@@ -20,6 +23,8 @@ ex) while True:
 
 
 ### 2. 날짜 모듈
+예제 : [Ex1](https://github.com/Lseonm/hrd-python-24/blob/main/Day07/datetime_Ex.py)
+
 * datetime의 now() 메소드
 ```
 ex) today = datetime.now()
@@ -44,6 +49,11 @@ print(today_str)
 
 
 ### 3. 웹 크롤링
+예제 : [Hollys 웹 페이지 크롤링](https://github.com/Lseonm/hrd-python-24/blob/main/Day07/WebCrawling.py)
+
+[Hollys.csv 엑셀 파일](https://github.com/Lseonm/hrd-python-24/blob/main/Day07/Hollys_table_EXCEL.csv)
+[Hollys.csv파일](https://github.com/Lseonm/hrd-python-24/blob/main/Day07/Hollys_table.csv)
+
 * 크롤링 가능한 사이트 확인 방법
 ```
 https://www.hollys.co.kr/robots.txt 접속
@@ -71,6 +81,9 @@ csv 파일로 변환시켜줌
 ```
 
 * matplotlib 패키지
+
+예제 : [Ex1](https://github.com/Lseonm/hrd-python-24/blob/main/Day07/Matplot_Ex.py)
+
 ```
 엑셀을 잘 활용하지 못 할 경우 꾸미는데 유용함
 ```

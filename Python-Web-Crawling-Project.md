@@ -15,13 +15,6 @@
 
 연도별 판매 실적과 연도별 차량 판매 순위 분석 후 하반기 판매 수요 예측 (특정 차량 결함 등 판매에 영향을 미치는 사안 검색)
 ```
-
-
-### 주제 선정 이유
-```
-차량에 관심도 있고, 
-```
-
 ```
 주식 시가총액
 https://finance.naver.com/sise/sise_market_sum.naver?&page=1
@@ -29,9 +22,12 @@ https://finance.naver.com/sise/sise_market_sum.naver?&page=1
 환율 변화
 https://finance.naver.com/marketindex/exchangeDetail.naver?marketindexCd=FX_USDKRW
 
-특정 종목 선정 후 비교
+*****특정 종목 선정 후 전망 예측****
 https://finance.naver.com/item/sise.naver?code=005930
 ```
+
+
+
 
 
 ### 발표

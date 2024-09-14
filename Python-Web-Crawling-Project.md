@@ -28,6 +28,9 @@ https://finance.naver.com/sise/sise_market_sum.naver?&page=1
 
 환율 변화
 https://finance.naver.com/marketindex/exchangeDetail.naver?marketindexCd=FX_USDKRW
+
+특정 종목 선정 후 비교
+https://finance.naver.com/item/sise.naver?code=005930
 ```
 
 

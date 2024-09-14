@@ -25,6 +25,9 @@
 ```
 주식 시가총액
 https://finance.naver.com/sise/sise_market_sum.naver?&page=1
+
+환율 변화
+https://finance.naver.com/marketindex/exchangeDetail.naver?marketindexCd=FX_USDKRW
 ```
 
 

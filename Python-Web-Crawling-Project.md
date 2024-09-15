@@ -14,13 +14,11 @@
 [다나와 자동차] : (https://auto.danawa.com/auto/?Work=record&Tab=Model&Brand=303,307,304,312,321&Month=2024-01-00&MonthTo=)
 
 연도별 판매 실적과 연도별 차량 판매 순위 분석 후 하반기 판매 수요 예측 (특정 차량 결함 등 판매에 영향을 미치는 사안 검색)
-```
-```
-주식 시가총액
-https://finance.naver.com/sise/sise_market_sum.naver?&page=1
 
-환율 변화
-https://finance.naver.com/marketindex/exchangeDetail.naver?marketindexCd=FX_USDKRW
+
+HTML 오류 주제 수정 -> 특정 종목 선정 후 전망 예측
+```
+```
 
 *****특정 종목 선정 후 전망 예측****
 https://finance.naver.com/item/sise.naver?code=005930

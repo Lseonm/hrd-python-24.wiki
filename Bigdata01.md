@@ -50,16 +50,36 @@ print(np_array1.shape) # 텐서(,)가 1이고 5개가 있다는 의미 -> Vector
 > 1차원
 ```
 2 3 4  --> shape : (3,)
+
+텐서 = 1
 ```
 
 > 2차원 (행열)
 ```
 2 3 4
 6 7 8   --> shape : (2(행), 3(열))
+
+텐서 = 2
 ```
 
+> 3차원
+```
+shape : (4, 3, 2)
+(4,3) 2차원 배열이 2개 존재
 
+텐서 = 3
+```
 
+* 속성들
+```
+ex) a = np.array([2,3,4])
+
+print(a.shape) -> 객체 형상
+print(a.ndim) -> 차원
+print(a.dtype) -> 요소의 자료형
+print(a.itemsize) -> 요소의 크기
+print(a.size) -> 요소의 수
+```
 
 
 

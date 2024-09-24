@@ -135,6 +135,40 @@ for i in range(100):
 ```
 
 
+* while문
+> while을 활용한 리스트에서 값 빼기
+```
+# 네트워크에서 시스템으로 값이 들어옴 (0은 오류값)
+list_values = [1,0,1,0,1,0,1,1,1,1]
+error = 0
+
+while error in list_values:
+    list_values.remove(error)
+
+print(list_values)
+
+[1, 1, 1, 1, 1, 1, 1]
+```
+
+
+### 5. 기본 함수
+* reversed() 함수
+```
+list_a = [1,2,3,4,5,6,7]
+reversed_list_a = reversed(list_a)
+
+print(reversed_list_a)
+
+<list_reverseiterator object at 0x0000022508882710> <- 주소값이 나옴
+
+
+* 역순 출력 *
+for elemnet in reversed_list_a:
+    print(elemnet, end="  ")
+
+7  6  5  4  3  2  1 
+```
+
 
 
 

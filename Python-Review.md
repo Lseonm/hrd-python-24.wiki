@@ -59,9 +59,68 @@ if last_character in "13579":
 
 
 
+* pass 키워드
+> 전체 골격을 잡을 때 빈 칸으로 두면 오류가 남 -> pass 키워드 사용
+```
+ex) num = int(input("정수 입력 : "))
+if num > 0:
+    pass
+else:
+    print("음수")
+```
+
+
+* raise 키워드
+```
+자바에서의 throw랑 같은 의미임
+
+> 오류 발생 시 오류 내용을 알려줌
+
+ex) num = int(input("정수 입력 : "))
+if num > 0:
+    raise NameError
+else:
+    print("음수")
+```
+
+
+### 3-1. 리스트
+* 리스트 추가
+> append() 함수
+```
+append(objcet)
+
+사용 시 리스트 마지막에 요소가 추가됨
+```
+
+> insert() 함수
+```
+insert(index, object)
+
+사용 시 대체 되는 것이 아니고 한 칸씩 밀려남
+
+ex) values = [1, 2, 3, 4, 5]
+values.insert(0, 0)
+print(values)
+
+[0, 1, 2, 3, 4, 5]
+```
+
+
+### 3-2. 딕셔너리
+* 딕셔너리 (dict)
+> 키:값 으로 저장
 
 
 
+
+### 4. 반복문
+
+* range()함수
+```
+ex) number = list(range(100))
+0~99 까지의 값이 들은 리스트
+```
 
 
 

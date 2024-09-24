@@ -12,6 +12,11 @@
 
 
 ### 2. 넘파이
+예제 : [Ex1](https://github.com/Lseonm/hrd-python-24/blob/main/Numpy/Numpy_Ex.py)
+[Ex2](https://github.com/Lseonm/hrd-python-24/blob/main/Numpy/Numpy_Ex2.py)
+
+[Numpy 함수 예제](https://github.com/Lseonm/hrd-python-24/blob/main/Numpy/Arange_Ex.py)
+
 * 머신러닝 툴
 ```
 미분을 잘 빠르게 도와주는 도구
@@ -182,6 +187,8 @@ print(np_arr2)
 
 
 ### 3. 브로드캐스팅
+예제 : [브로드캐스팅 예제](https://github.com/Lseonm/hrd-python-24/blob/main/Numpy/Broadcast_Ex.py)
+
 > 스칼라를 차원에 맞게 벡터로 확장시켜줌
 
 > 차원이 다른 배열의 사칙연산

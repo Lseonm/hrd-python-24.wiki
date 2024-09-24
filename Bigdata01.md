@@ -76,9 +76,23 @@ ex) a = np.array([2,3,4])
 
 print(a.shape) -> 객체 형상
 print(a.ndim) -> 차원
-print(a.dtype) -> 요소의 자료형
+print(a.dtype) -> 요소의 자료형 (np.array 선언 시 dtpye 옵션 설정 가능)
 print(a.itemsize) -> 요소의 크기
 print(a.size) -> 요소의 수
+```
+
+
+* 2차원 리스트
+```
+ex) b = np.array[[1,2,3],[4,5,6]]
+
+print(b)
+>> [[1, 2, 3]
+    [4, 5, 6]]  
+--> 특성 3개(행의 하나하나의 값), 데이터 2개(행의 수)
+
+print(b.shape)
+>> (2, 3)
 ```
 
 

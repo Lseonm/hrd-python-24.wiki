@@ -182,20 +182,39 @@ print(list_a)
 ### 6. 함수
 * 4가지
 ```
-소비형, 생산형, 함수형, 보여주기(show)
+소비형, 생산형, 함수형, show형(보여주기)
 ```
 
 * 함수 생성
 ```
 def 키워드 사용
 ```
-> def 사용 이점
-```
-함수 포인터 
-함수를 변수로 던져줌 (변수로 함수 위치 이동)
 
-(C언어에서 콜백함수)
+* def 사용 이점
 ```
+함수 포인터 (고차함수) 
+함수를 변수로 사용할 수 있음 (변수로 함수 위치 이동)
+```
+
+* 콜백함수
+```
+ex) def function1() :
+    print("function1")
+
+def function2(func):
+    return func()
+
+function2(function1) # 아래랑 같은 의미
+
+func = function1 # 위랑 같은 의미
+function2(func)
+
+>> function1
+   function1
+```
+
+
+
 
 
 

@@ -1,6 +1,8 @@
 ## review referencing Book
 
 ### 1. 자료형과 문자열
+예제 : [Ex1](https://github.com/Lseonm/hrd-python-24/blob/main/Review/Ex1.py)
+
 * len() 함수
 > 문자열의 길이 확인
 
@@ -180,6 +182,8 @@ print(list_a)
 
 
 ### 6-1. 함수
+예제 : [함수 예제](https://github.com/Lseonm/hrd-python-24/blob/main/Review/def_Ex.py)
+
 * 4가지
 ```
 소비형, 생산형, 함수형, show형(보여주기)
@@ -224,6 +228,8 @@ ex) add(3,4)
 
 
 ### 6-2. 가변 매개변수
+예제 : [가변 파라미터 예제](https://github.com/Lseonm/hrd-python-24/blob/main/Review/Parameter_Ex.py)
+
 * 디폴트 파라미터
 > 파라미터 값을 미리 선언
 ```

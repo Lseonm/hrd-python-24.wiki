@@ -153,6 +153,7 @@ print(list_values)
 
 ### 5. 기본 함수
 * reversed() 함수
+> iterator가 포함됨 (연속적이지 않고 순차적이라 방황하는거임 (_next_))
 ```
 list_a = [1,2,3,4,5,6,7]
 reversed_list_a = reversed(list_a)

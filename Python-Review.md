@@ -118,9 +118,26 @@ print(values)
 
 * range()함수
 ```
-ex) number = list(range(100))
-0~99 까지의 값이 들은 리스트
+0~99 까지의 값이 들은 리스트 방식
+
+> numbers = list(range(100))
+
+
+(list comprehension)
+> numbers = [_ for _ in range(100)]
+(이 방식이 제일 빠름)
+
+
+> number = []
+
+for i in range(100):
+    number.append(i)
 ```
+
+
+
+
+
 
 
 

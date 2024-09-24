@@ -168,6 +168,12 @@ for elemnet in reversed_list_a:
     print(elemnet, end="  ")
 
 7  6  5  4  3  2  1 
+
+> 내장 함수 revers() 사용 시 원본 값이 변경됨
+list_a.reverse()
+print(list_a)
+
+[7, 6, 5, 4, 3, 2, 1]
 ```
 
 

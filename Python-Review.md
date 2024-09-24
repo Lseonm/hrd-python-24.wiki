@@ -226,7 +226,16 @@ ex) add(3,4)
 ### 6-2. 가변 매개변수
 ```
 * 키워드 : 매개변수의 끝에 와야함 (처음에 오면 안됨)
-ex) def print_n_times(n, *values):
+
+def print_n_times(n, *args):
+    for i in range(n):
+        for arg in args:
+            print(arg)
+        print()
+
+print_n_times(3, 1,2,3,4,5,6,7,8,9,10)
+
+>> 1~10까지 하나씩 3번 반복
 ```
 
 

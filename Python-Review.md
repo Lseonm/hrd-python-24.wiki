@@ -224,8 +224,16 @@ ex) add(3,4)
 
 
 ### 6-2. 가변 매개변수
+* 디폴트 파라미터
+> 파라미터 값을 미리 선언
+```
+def function(param1= 10, param2=20):
+    return param1 + param2
+```
+* 가변 매개변수
 ```
 * 키워드 : 매개변수의 끝에 와야함 (처음에 오면 안됨)
+(단, 디폴트 파라미터를 사용하면 순서 상관없음)
 
 def print_n_times(n, *args):
     for i in range(n):

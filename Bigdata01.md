@@ -33,13 +33,18 @@ list_a = [1,2,3,4,5]
 np_array1 = np.array(list_a)
 
 print(list_a)
-print(np_array1) # 리스트에 , 가 없이 출력됨
+print(np_array1) # 배열로 출력됨 ( ,가 없음)
 
 >> [1, 2, 3, 4, 5]
    [1 2 3 4 5]
 ```
 
-
+* shape
+```
+# print(list_a.shape) # 리스트에는 shape이 없음
+print(np_array1.shape) # 텐서(,)가 1이고 5개가 있다는 의미 -> Vector
+--> w1*1 + w2*2 + w3*3 + w4*4 + w5*5
+```
 
 
 

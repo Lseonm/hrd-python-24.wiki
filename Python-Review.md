@@ -30,6 +30,23 @@ f"{}" 함수를 더 많이 사용함
 ```
 
 
+### 2. 조건문
+* if문 (elif, else)
+```
+*in* (파이썬스러운 코딩 방식)
+
+ex) number = input("정수 입력 : ")
+last_character = number[-1]
+
+if last_character in "02458":
+    print("짝수")
+if last_character in "13579":
+    print("홀수")
+```
+
+
+
+
 
 
 

@@ -130,10 +130,29 @@ eye(n)
 
 -> n X n 크기의 단위행렬 생성
 
-ex) 대각선이 10인 4X4 행렬 생성
+ex) 대각선의 값이 10인 4X4 행렬 생성
 
-ex = 10 * np.eye(20)
+ex = 10 * np.eye(4)
 print(ex)
+```
+
+> arrange 함수
+```
+ex) np_arr = np.arange(0, 10)
+print(np_arr)
+
+>> [0 1 2 3 4 5 6 7 8 9]
+```
+> reshape 속성
+```
+np_arr1 = np_arr.reshape(5,2)
+print(np_arr1)
+
+>> [[0 1]
+ [2 3]
+ [4 5]
+ [6 7]
+ [8 9]]
 ```
 
 

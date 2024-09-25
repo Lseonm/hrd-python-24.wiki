@@ -20,6 +20,7 @@ print(np.insert(b, 1, 4, axis=0))
     [3 3]]
 
 ex) print(np.insert(b, 1, 4, axis=1))
+
 >> [[1 4 1]
    [2 4 2]
    [3 4 3]]

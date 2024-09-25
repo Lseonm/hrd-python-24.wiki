@@ -341,9 +341,46 @@ Ax[1,1].imshow(y)
 
 
 
+### 5. 판다스 (pandas) 패키지
+
+* 기능 2가지
+```
+> 시리즈
+
+> 데이터프레임
+```
+
+* import
+```
+import pandas as pd
+```
 
 
+* Series
+```
+같은 자료형의 데이터를 저장하는 인덱싱된 1차원 배열로
 
+시리즈 데이터를 만드는 것은 Series 클래스를 사용함.
+```
+
+* isna() 함수
+> 시리즈 데이터값 중 비어있는 곳 확인
+```
+ex) se = pd.Series([1, 2, None, 4])
+
+print(se.isna()) 
+# 빈 값이 들어있는지 확인 (값이 비어있으면 True 반환)
+
+>> 0    False
+   1    False
+   2     True
+   3    False
+   dtype: bool
+
+
+Series(index=['a','b','c','d') 매개변수에 index를 줘서 인덱스를 영어로도 구분 가능
+
+```
 
 
 

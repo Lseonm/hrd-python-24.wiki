@@ -301,6 +301,48 @@ plt.show()
 ex) plt.savefig("Sin-Cos-Tan.png")
 ```
 
+* sublpots()
+> 여러 종류 그래프 한 화면에 그리기
+```
+ex) (Fig, Ax) = plt.subplots(nrows=2, ncols=2)
+plt.show()
+
+--> 총 4개의 그래프가 나옴
+```
+
+* scatter()
+> 분포도 등 나타낼 때 선점도
+```
+ex) (Fig, Ax) = plt.subplots(nrows=2, ncols=2)
+
+x = np.random.randn(100)
+y = np.random.randn(100)
+
+Ax[0, 0].scatter(x,y) # 첫 번째 그래프에 그리기 (안쓰면 맨 뒤에 그려짐)
+
+plt.show()
+```
+
+* bar()
+> 막대그래프
+```
+ex) x = np.arange(10) # x축을 0 ~ 9
+y = np.random.uniform(0, 10, 10)
+Ax[0,1].bar(x, y) # 막대 그래프
+```
+
+* imshow()
+> 이미지를 그림
+```
+ex) y = np.eye(100)
+Ax[1,1].imshow(y)
+```
+
+
+
+
+
+
 
 
 

@@ -276,9 +276,26 @@ plt.show()
 
 * linspace()
 > 그래프를 좀 더 정밀하게 그려줌
+```
+ex) X = np.linspace(0, 2*np.pi, 1_000)
+y1 = np.sin(X)
+y2 = np.cos(X)
+y3 = np.tan(X)
+
+plt.title('Sin-Cos-Tan')
+plt.plot(X,y1,'b',label = 'Sin') --> 선 이름 설정
+plt.plot(X,y2,'r',label = 'Cos') --> 선 이름 설정
+plt.plot(X,y3,'c',label = 'Tan') --> 선 이름 설정
+
+plt.legend() --> 설정한 label대로 그래프 설명
+
+plt.axis([0,2*np.pi, -2, 2])
+
+plt.show()
+```
 
 
-* savefig()
+* savefig("파일 이름")
 > 그래프를 파일로 저장시켜줌
 ```
 ex) plt.savefig("Sin-Cos-Tan.png")

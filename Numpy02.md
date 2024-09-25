@@ -197,7 +197,17 @@ print(np_value2)
 >> 평균값이 165, 표준편차가 10인 10X10 행렬 생성
 ```
 
+* 선형방정식
+> linalg 모듈의 solve() 함수 사용
+```
+ex) a = np.array([[1,2], [1, -3]])
+b = np.array([6, 1])
 
+s = np.linalg.solve(a,b)
+print(s)
+
+>> [4. 1.]
+```
 
 
 

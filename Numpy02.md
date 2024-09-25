@@ -1,6 +1,11 @@
 ## bigdata, data analysis
 
 ### 1. 넘파이 함수
+예제 : [axis](https://github.com/Lseonm/hrd-python-24/blob/main/Numpy02/axis_Ex.py)
+
+[sort, append](https://github.com/Lseonm/hrd-python-24/blob/main/Numpy02/numpy_Ex1.py)
+
+[reshape](https://github.com/Lseonm/hrd-python-24/blob/main/Numpy02/reshape_Ex.py)
 
 * 행렬 내의 값 가져오는 방식 2가지
 ```
@@ -153,6 +158,8 @@ ex)   a        b
 
 
 ### 3. 넘파이 함수2
+예제 : [randn](https://github.com/Lseonm/hrd-python-24/blob/main/Numpy02/randn_Ex.py)
+
 * reshape()
 > 중요함. (많이 사용됨)
 ```
@@ -227,6 +234,10 @@ inv() 함수 사용 -> inv(a)
 
 
 ### 4. 데이터 시각화 (matplotlib)
+예제 : [matplot](https://github.com/Lseonm/hrd-python-24/blob/main/Numpy02/matplot_Ex.py)
+
+[matplot2](https://github.com/Lseonm/hrd-python-24/blob/main/Numpy02/matplot_Ex2.py)
+
 * 파이썬에서 가장 널리 사용되는 도구
 > 막대 그래프, 선 그래프, 산점도
 
@@ -342,6 +353,9 @@ Ax[1,1].imshow(y)
 
 
 ### 5. 판다스 (pandas) 패키지
+예제 : [pandas1](https://github.com/Lseonm/hrd-python-24/blob/main/Numpy02/Pandas_Ex.py)
+
+[pandas2](https://github.com/Lseonm/hrd-python-24/blob/main/Numpy02/Pandas_Ex2.py)
 
 * 기능 2가지
 ```

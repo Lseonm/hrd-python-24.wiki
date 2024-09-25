@@ -121,7 +121,7 @@ np.append([a],b, axis=0)
 
 
 ### 2. 행렬의 곱
-* @나 matmul() 사용해야 함.
+* @(엣) 이나 matmul() 사용해야 함.
 ```
 > np.matmul(a,b)
 
@@ -146,6 +146,24 @@ ex)   a        b
 
 
 
+
+
+### 3. 넘파이 함수2
+* reshape()
+> 중요함. (많이 사용됨)
+```
+값의 개수는 변하지 않고 형태를 바꿔줌
+ex) 4X4의 경우 reshape 으로 1X16, 16X1, 8X2, 2X8로 바꿀 수 있음
+
+ex) np_value1 = np.array([1,2,3,4,5,6,7,8])
+
+# 4X2로 형태 변환
+np_value2 = np_value1.reshape(4,2)
+--> 뒤에 -1을 넣어도 자동으로 바꿔줌. (reshape(4,-1)
+
+print(np_value2)
+
+```
 
 
 

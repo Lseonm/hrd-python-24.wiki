@@ -383,6 +383,33 @@ Series(index=['a','b','c','d') 매개변수에 index를 줘서 인덱스를 영�
 ```
 
 
+* DataFrame()
+```
+데이터프레임 생성은 데이터들의 Column(세로)의 수에 맞게 설정해야함
+```
+```
+ex) # 데이터 수집
+month_se = pd.Series(['1월', '2월', '3월', '4월'])
+income_se = pd.Series([9500, 6200, 6050, 7000])
+expenses_se = pd.Series([5040, 2350, 2300, 4800])
+
+# 데이터프레임 생성
+df = pd.DataFrame({"월":month_se, "수입":income_se, "지출":expenses_se})
+print(df)
+
+>>     월    수입    지출
+   0  1월  9500  5040
+   1  2월  6200  2350
+   2  3월  6050  2300
+   3  4월  7000  4800
+```
+
+
+
+
+
+
+
 
 
 

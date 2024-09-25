@@ -425,6 +425,21 @@ print(df)
 ex) df['Total'] = df.columns.name
 ```
 
+* sum()
+> 총합
+```
+df["Total"] = df.sum(axis=1) 
+--> 가로의 값(axis=1)을 모두 더한 값을 담을 column 추가
+```
+
+* mean()
+> 평균 구하는 함수
+```
+df["Mean"] = df.mean(axis=1)
+--> 가로의 값들(axis=1)의 평균을 담을 column 추가
+```
+
+
 
 
 

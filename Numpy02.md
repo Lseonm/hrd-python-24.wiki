@@ -78,7 +78,19 @@ b.T
     [1,2,3]]
 ```
 
+* sort()
+> 정렬
+```
+ex) np_value1 = np.array([5,3,2,0,1,9])
+np_value1.sort() --> 원본값 수정됨
 
+print(np_value1)
+>> [0 1 2 3 5 9]
+
+* 역순 출력 *
+print(np_value1[::-1])
+>> [9 5 3 2 1 0]
+```
 
 
 

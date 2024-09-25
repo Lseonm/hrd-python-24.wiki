@@ -1,7 +1,7 @@
 ## bigdata, data analysis
 
 ### 1. 넘파이 함수
-* insert
+* insert()
 ```
 insert(배열, 인덱스, 넣을 값, axis=0) 
 --> axis= 는 세로로 인덱스를 구분해 값을 넣음 (원래 값은 뒤로 밀려남 (삭제X))

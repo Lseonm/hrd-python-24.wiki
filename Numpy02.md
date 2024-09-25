@@ -226,6 +226,40 @@ inv() 함수 사용 -> inv(a)
 
 
 
+### 4. 데이터 시각화 (matplotlib)
+* 파이썬에서 가장 널리 사용되는 도구
+> 막대 그래프, 선 그래프, 산점도
+
+* import
+```
+import matplotlib.pyplot as plt
+```
+
+* 사용법
+> plot() --> 그래프 그리는 함수
+
+> show() --> 보여주는 함수
+```
+ex) y = [1,2,3,4,5]
+plt.plot(y)
+plt.show()
+```
+
+> xlabel(), ylabel()
+```
+X,Y에 대한 이름 설정
+```
+
+
+
+
+
+
+
+
+
+
+
 
 
 ***

@@ -230,6 +230,12 @@ print(f"바이어스 : {regression.intercept_}")
 (shape)
 ```
 
+* 당뇨 - bmi 예제
+```
+# bmi 의 모든 데이터 가져옴
+bmi = diabetes_X[:, 2] # 2번째 인덱스의 모든 데이터
+```
+
 
 * fit()
 > 학습 시켜주는 함수
@@ -250,7 +256,6 @@ ex) from sklearn.model_selection import train_test_split # 분류 시켜주는 �
                                                       train_size=0.8, test_size=0.2, random_state=0) 
 # 8:2, 7:3 비율, random_state는 시드
 ```
-
 
 
 

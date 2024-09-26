@@ -11,6 +11,15 @@ scikit-learn 배우고 ->
 import seaborn as sns
 ```
 
+* load_dataset("데이터 이름")
+> 데이터 셋 (집합) 불러오기
+```
+titanic = sns.load_dataset("titanic")
+
+seaborn 라이브러리에서 titanic 데이터 셋을 titanic 변수에 저장
+```
+
+
 * fillna()
 > column에서 값이 비어있는 곳에 값을 채우는 함수
 ```
@@ -37,6 +46,12 @@ titanic['embarked'] = titanic['embarked'].fillna('S')
 
 --> embarked의 비어있는 값을 'S'로 대체함
 ```
+
+
+
+
+
+
 
 
 

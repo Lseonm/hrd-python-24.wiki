@@ -16,10 +16,27 @@ import seaborn as sns
 ```
 ex) titanic["age"] = round(titanic['age'].fillna(titanic['age'].median()))
 
---> age행의 빈 곳을 age행의 중간값으로 삽입, age를 반올림 함수를 사용해 int형으로 변환
+--> age의 빈 곳을 age행의 중간값으로 삽입, age를 반올림 함수를 사용해 int형으로 변환
 ```
 
+* value_count()
+> column의 값 별로 카운트 해줌
+```
+ex) titanic['embarked'].value_counts()
 
+--> embarked의 값 별로 카운트
+
+>> embarked
+S    644
+C    168
+Q     77
+
+
+
+titanic['embarked'] = titanic['embarked'].fillna('S')
+
+--> embarked의 비어있는 값을 'S'로 대체함
+```
 
 
 

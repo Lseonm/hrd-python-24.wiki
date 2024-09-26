@@ -157,7 +157,14 @@ Data Processing (설명까지) -> Exploratory Data Analysis -> Feature Engineeri
 
 
 
-
+* 선형 회귀 (수치,숫자)
+> 예시
+```
+부모의 키와 자녀의 키의 관계 조사
+면적에 따른 주택의 가격
+연령에 따른 실업률 예측
+공부 시간과 학점 과의 관계 등
+```
 
 
 

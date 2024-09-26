@@ -2,16 +2,6 @@
 
 ### 1. 머신러닝 기초
 
-* 데이터 종류
-```
-> Tabular : ex) 엑셀 형태
-
-> Image : -Still Image, -Video
-
-> Sequential (시계열) : -Time-Series, -Sound
-tensor가 보통 3임.
-```
-
 * 사용할 머신러닝 Tool
 ```
 scikit-learn 배우고 -> 
@@ -61,7 +51,21 @@ titanic['embarked'] = titanic['embarked'].fillna('S')
 
 
 
+### 2. 데이터 분석
+* 데이터 종류
+```
+> Tabular : ex) 엑셀 형태
 
+> Image : -Still Image, -Video
+
+> Sequential (시계열) : -Time-Series, -Sound
+tensor가 보통 3임.
+```
+
+* 데이터 분석 순서
+```
+Data Processing (설명까지) -> Exploratory Data Analysis -> Feature Engineering -> Maching Learning
+```
 
 
 

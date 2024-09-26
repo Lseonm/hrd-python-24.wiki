@@ -230,6 +230,7 @@ print(f"바이어스 : {regression.intercept_}")
 (shape)
 ```
 
+
 * fit()
 > 학습 시켜주는 함수
 ```
@@ -238,6 +239,18 @@ from sklearn import linear_model
 regression = linear_model.LinearRegression()
 regression.fit(X_train, y_train)
 ```
+
+
+
+* 분류 시켜주는 툴
+> sklearn.model_selection import train_test_split
+```
+ex) from sklearn.model_selection import train_test_split # 분류 시켜주는 툴
+(X_train, X_test, y_train, y_test) = train_test_split(diabetes_X_new, diabetes_y,
+                                                      train_size=0.8, test_size=0.2, random_state=0) 
+# 8:2, 7:3 비율, random_state는 시드
+```
+
 
 
 

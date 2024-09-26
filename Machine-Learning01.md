@@ -89,7 +89,27 @@ Data Processing (설명까지) -> Exploratory Data Analysis -> Feature Engineeri
 
 
 
+* 종류
+> 지도 학습 (많이 사용)
+```
+정답 표를 보고 예측해 나아가는 방식 (ex) 딥러닝)
 
+- 회귀
+
+- 판단트리
+
+- 랜덤 포리스트
+
+-분류
+```
+
+> 비지도 학습
+```
+- 클러스트링
+```
+
+
+> 강화 학습
 
 
 

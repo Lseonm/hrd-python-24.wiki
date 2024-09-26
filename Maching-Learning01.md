@@ -1,6 +1,18 @@
 ## ML
 
 ### 1. 머신러닝 기초
+
+* 데이터 종류
+```
+> Tabular : ex) 엑셀 형태
+
+> Image : -Still Image, -Video
+
+> Sequential (시계열) : -Time-Series, -Sound
+tensor가 보통 3임.
+```
+
+* 머신러닝 Tool
 ```
 scikit-learn 배우고 -> 
 (외부 라이브러리) Tensor flow (Google 제공)

@@ -12,7 +12,7 @@
 tensor가 보통 3임.
 ```
 
-* 머신러닝 Tool
+* 사용할 머신러닝 Tool
 ```
 scikit-learn 배우고 -> 
 (외부 라이브러리) Tensor flow (Google 제공)

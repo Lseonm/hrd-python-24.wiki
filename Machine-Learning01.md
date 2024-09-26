@@ -208,6 +208,36 @@ print(f"바이어스 : {regression.intercept_}")
 
 
 
+* 손실함수 (loss function)
+> 직선과 데이터 사이의 간격을 제곱하여 합한 값
+```
+최솟값 : 미분 => 0
+```
+
+
+* 선형 회귀에서 경사하강법
+```
+기울기에 -가 붙음
+```
+
+
+* 학습 데이터
+```
+학습 데이터는 2차원 배열로 해야 함
+```
+```
+데이터의 형태를 항상 확인해줘야 함
+(shape)
+```
+
+* fit()
+> 학습 시켜주는 함수
+```
+from sklearn import linear_model
+
+regression = linear_model.LinearRegression()
+regression.fit(X_train, y_train)
+```
 
 
 

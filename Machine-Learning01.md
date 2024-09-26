@@ -9,6 +9,9 @@ scikit-learn 배우고 ->
 ```
 
 * seaborn 라이브러리
+
+예제 : [seaborn](https://github.com/Lseonm/hrd-python-24/blob/main/ML01/Ex1.py)
+
 ```
 import seaborn as sns
 ```
@@ -82,6 +85,9 @@ Data Processing (설명까지) -> Exploratory Data Analysis -> Feature Engineeri
 
 
 ### 3. 머신러닝
+예제 : [sklearn Ex1](https://github.com/Lseonm/hrd-python-24/blob/main/ML01/sklearn_Ex.py)
+[sklearn Ex2](https://github.com/Lseonm/hrd-python-24/blob/main/ML01/sklearn_Ex2.py)
+
 * 순서
 ```
 학습 데이터 모으기 (크롤링) -> 학습 데이터 정제 -> 모델 학습하기 -> 평가 -> 예측
@@ -231,6 +237,9 @@ print(f"바이어스 : {regression.intercept_}")
 ```
 
 * 당뇨 - bmi 예제
+
+예제 : [당뇨 예제](https://github.com/Lseonm/hrd-python-24/blob/main/ML01/blood_sugar_Ex.py)
+
 ```
 # bmi 의 모든 데이터 가져옴
 bmi = diabetes_X[:, 2] # 2번째 인덱스의 모든 데이터

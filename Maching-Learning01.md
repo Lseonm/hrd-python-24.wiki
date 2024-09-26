@@ -51,6 +51,11 @@ titanic['embarked'] = titanic['embarked'].fillna('S')
 
 
 
+
+
+
+
+
 ### 2. 데이터 분석
 * 데이터 종류
 ```
@@ -64,8 +69,18 @@ tensor가 보통 3임.
 
 * 데이터 분석 순서
 ```
-Data Processing (설명까지) -> Exploratory Data Analysis -> Feature Engineering -> Maching Learning
+Data Processing (설명까지) -> Exploratory Data Analysis -> Feature Engineering -> Machine Learning
 ```
+
+
+* 인공지능, 머신 러닝, 딥러닝
+```
+(포괄적) 인공 지능 -> 머신 러닝 -> 딥러닝 순으로 심화
+```
+
+
+
+
 
 
 

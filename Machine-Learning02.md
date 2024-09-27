@@ -182,6 +182,24 @@ XOR 연산이 안됨
 
  
 
+> 일반적으로 많이 사용되는 활성화 함수
+```
+> Sigmoid
+
+> TanH
+
+> ReLU
+```
+
+
+
+
+
+### 3. tensorflow
+```
+import tensorflow as tf
+```
+
 
 
 

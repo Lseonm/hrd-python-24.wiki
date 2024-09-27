@@ -35,7 +35,7 @@ X = X.flatten()
 y = y.flatten()
 ```
 
-* 예시 코드
+* 예시 코드 (경사 하강법)
 ```
 import numpy as np
 import matplotlib.pyplot as plt
@@ -73,6 +73,32 @@ y = y.flatten()
 
 print(X)
 print(y)
+
+# 초기화 0.0, 1.0
+W = 1.0 # 기울기
+b = 0.8 # 절편
+
+lr = 0.01 # 학습률
+
+epochs = 1000 # 반복 수
+n = len(X) # 입력 데이터 개수
+
+for _ in range(epochs):
+    y_hat = W * X + b # 예측값
+    error = y_hat - y # 오류 찾기 (y는 정답)
+
+    dW = (2/n) * sum(X * error)
+    db = (2/n) * sum(error)
+    W = W - lr * dW # 기울기 수정
+    b = b - lr *db # 절편 수정
+
+    print(f"W : {W}, b : {b}")
+
+    from sklearn.linear_model import LinearRegression
+
+    regression = LinearRegression()
+    regression.fit(X_new,y)
+    print(f"W : {regression.coef_}, b : {regression.intercept_}")
 ```
 
 

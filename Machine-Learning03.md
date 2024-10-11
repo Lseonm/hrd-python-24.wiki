@@ -39,7 +39,7 @@ print(load_model.predict(X))
 > Model 클래스 상속 (파이토치에서 사용)
 ```
 
-* 손실함수 사용
+* 손실함수 (loss) 사용
 ```
 > MSE (MeanSquaredError) : 값이 숫자 일 때 사용
 
@@ -49,6 +49,44 @@ print(load_model.predict(X))
 
 > SparseCategoricalCrossentropy : 0이 거의 없을 때 사용 (정답 레이블은 정수로 제공되어야 함)
 ```
+
+
+* 옵티마이저
+```
+> SGD : 확률적 경사 하강법 -> 느림
+
+> Adam : loss값이 더디면 가속이 붙음 (많이 사용)
+```
+
+* 활성화 (Activation) 함수
+```
+> relu (많이 씀)
+
+> softmax
+
+> sigmoid
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

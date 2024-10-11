@@ -20,7 +20,7 @@ print(load_model.predict(X))
 
 
 
-* One Hot Encoding
+* One Hot Encoding (학습 빠르고 잘됨)
 ```
 정답을 1.0 으로 하여 target 설정
 ```
@@ -51,12 +51,15 @@ print(load_model.predict(X))
 ```
 
 
+
 * 옵티마이저
 ```
 > SGD : 확률적 경사 하강법 -> 느림
 
 > Adam : loss값이 더디면 가속이 붙음 (많이 사용)
 ```
+
+
 
 * 활성화 (Activation) 함수
 ```
@@ -70,7 +73,23 @@ print(load_model.predict(X))
 
 
 
+* MinMaxScaler
+> 가장 작은 값을 0 으로 가장 큰 값을 1로 해서 값 재설정
+```
+ex) from sklearn.preprocessing import MinMaxScaler
 
+data = [[-1,2], [-0.5, 6], [0,10], [1,18]]
+
+scaler = MinMaxScaler()
+scaler.fit(data)
+
+print(scaler.transform(data))
+
+>> [[0.   0.  ]
+ [0.25 0.25]
+ [0.5  0.5 ]
+ [1.   1.  ]]
+```
 
 
 

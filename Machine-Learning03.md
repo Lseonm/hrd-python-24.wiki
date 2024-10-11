@@ -8,17 +8,6 @@
 ```
 
 
-* 모델 방식
-```
-> Functional (함수적) : 실무 사용
-
-> Sequential (레이어(층)을 쌓음)
-
-> Class 상속 -> 내부적으로 weight 적층  : 실무 사용
-```
-
-
-
 * 학습한 모델 저장 및 불러오기
 ```
 ex) model.save("XORGATE.keras")
@@ -39,20 +28,27 @@ print(load_model.predict(X))
 
 
 
+### 2. 모델 복습
+* keras -> tensorflow 에서 사용
+> keras 사용 방법
+```
+> Sequential -> Dense 사용
 
+> 함수형 api사용
 
+> Model 클래스 상속 (파이토치에서 사용)
+```
 
+* 손실함수 사용
+```
+> MSE (MeanSquaredError) : 값이 숫자 일 때 사용
 
+> BinaryCrossentropy : 레이블이 2개 일 때 사용 ex) 강아지, 강아지 아님
 
+> Categoricalentropy : 레이블이 3개 이상일 때 사용 (정답 레이블은 원 핫 인코딩으로 제공되어야 함)
 
-
-
-
-
-
-
-
-
+> SparseCategoricalCrossentropy : 0이 거의 없을 때 사용 (정답 레이블은 정수로 제공되어야 함)
+```
 
 
 
